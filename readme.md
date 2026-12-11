@@ -52,3 +52,7 @@ To study and draw the Gib and Cotter Joint using AutoCAD software.
 ### Result
 
 Thus, the Gib and Cotter Joint was successfully drawn using AutoCAD software and its construction and working principle were studied.
+
+
+<img width="3308" height="2339" alt="image" src="https://github.com/user-attachments/assets/0e9f54d8-d70a-40e3-b071-6e7b0ab33418" />
+
