@@ -27,25 +27,6 @@ To study and draw the Gib and Cotter Joint using AutoCAD software.
 7. Assemble all the components to form the Gib and Cotter Joint.
 8. Check the dimensions and save the final drawing.
 
-### **5. FLOWCHART**
-
-Start\
-↓\
-Open AutoCAD\
-↓\
-Set Drawing Units\
-↓\
-Draw Connecting Rods\
-↓\
-Draw Gib and Cotter\
-↓\
-Assemble the Joint\
-↓\
-Check Dimensions\
-↓\
-Save the Drawing\
-↓\
-Stop
 
 ### **6. ADVANTAGES**
 
@@ -68,6 +49,6 @@ Stop
 3. Foundation bolts.
 4. Engineering machinery.
 
-### **9. CONCLUSION**
+### Result
 
 Thus, the Gib and Cotter Joint was successfully drawn using AutoCAD software and its construction and working principle were studied.
