@@ -55,4 +55,6 @@ Thus, the Gib and Cotter Joint was successfully drawn using AutoCAD software and
 
 
 <img width="3308" height="2339" alt="image" src="https://github.com/user-attachments/assets/0e9f54d8-d70a-40e3-b071-6e7b0ab33418" />
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/b9cb3525-e622-4a69-9ef6-7a0ff6b1c14b" />
+
 
